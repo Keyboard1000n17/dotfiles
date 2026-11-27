@@ -1,0 +1,10 @@
+(
+    output: "all",
+    source: Path("/home/keyboard1000n17/backgrounds/abstract-swirls.jpg"),
+    filter_by_theme: true,
+    rotation_frequency: 600,
+    transition_duration: 500,
+    filter_method: Lanczos,
+    scaling_mode: Zoom,
+    sampling_method: Alphanumeric,
+)

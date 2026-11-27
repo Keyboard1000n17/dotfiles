@@ -1,0 +1,9 @@
+(
+    output: "eDP-1",
+    source: Path("/home/keyboard1000n17/backgrounds/abstract-swirls.jpg"),
+    filter_by_theme: false,
+    rotation_frequency: 600,
+    filter_method: Lanczos,
+    scaling_mode: Zoom,
+    sampling_method: Alphanumeric,
+)

@@ -1,0 +1,12 @@
+[submodule "nvim/.config/nvim"]
+	path = nvim/.config/nvim
+	url = git@github.com:Keyboard1000n17/nvim-config
+[submodule "tmux/.config/tmux/plugins/tmux-plugins/tmux-cpu"]
+	path = tmux/.config/tmux/plugins/tmux-plugins/tmux-cpu
+	url = git@github.com:tmux-plugins/tmux-cpu
+[submodule "tmux/.config/tmux/plugins/tmux-plugins/tmux-battery"]
+	path = tmux/.config/tmux/plugins/tmux-plugins/tmux-battery
+	url = git@github.com:tmux-plugins/tmux-battery
+[submodule "tmux/.config/tmux/plugins/catppuccin/tmux"]
+	path = tmux/.config/tmux/plugins/catppuccin/tmux
+	url = git@github.com:catppuccin/tmux

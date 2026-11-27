@@ -1,0 +1,26 @@
+name: "Catppuccin Mocha"
+type: "dark"
+foreground:
+  default: "#cdd6f4"
+  link: "#89b4fa"
+  bottomBarLeft: "#313244"
+background:
+  default: "transparent"
+  bottomBar: "#313244"
+  bottomBarLeft: "#a6e3a1"
+  codeBlock: "#181825"
+  inlineCode: "#45475a"
+  tasklist: "#45475a"
+alerts:
+  borderCharacterColor:
+    note: "#74c7ec"
+    tip: "#a6e3a1"
+    important: "#cba6f7"
+    warning: "#f9e2af"
+    caution: "#f38ba8"
+  text:
+    note: "#74c7ec"
+    tip: "#a6e3a1"
+    important: "#cba6f7"
+    warning: "#f9e2af"
+    caution: "#f38ba8"

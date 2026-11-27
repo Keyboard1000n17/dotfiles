@@ -1,0 +1,13 @@
+{
+    (
+        modifiers: [
+            Super,
+        ],
+        key: "Print",
+    ): System(Screenshot),
+    (
+        modifiers: [
+            Super,
+        ],
+    ): System(WorkspaceOverview),
+}

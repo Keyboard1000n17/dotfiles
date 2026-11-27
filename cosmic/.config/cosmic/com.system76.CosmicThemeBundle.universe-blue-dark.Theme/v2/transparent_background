@@ -1,0 +1,20 @@
+(
+    base: "#33333371",
+    component: (
+        base: "#49494971",
+        hover: "#5454547F",
+        pressed: "#6161618D",
+        selected: "#5454547F",
+        selected_text: "#3479A1FF",
+        focus: "#3479A1FF",
+        divider: "#FFFFFF33",
+        on: "#FFFFFFFF",
+        disabled: "#49494938",
+        on_disabled: "#FFFFFFA6",
+        border: "#BEBEBEFF",
+        disabled_border: "#BEBEBE80",
+    ),
+    divider: "#5454548D",
+    on: "#FFFFFFFF",
+    small_widget: "#41414140",
+)
